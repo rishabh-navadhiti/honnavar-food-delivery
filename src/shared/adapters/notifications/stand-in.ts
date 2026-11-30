@@ -2,7 +2,7 @@
  * STAND-IN: nothing is sent by SMS or WhatsApp. Each update is written to the in-app message log
  * (the `messages` table), which customers, partners and agents read on their Messages screen.
  *
- * Declared in spec 002 (FR-045) and docs/fidelity-matrix.md ("SMS / WhatsApp status updates").
+ * Declared in spec 002 (FR-045) and docs/poc-scope.md ("SMS / WhatsApp status updates").
  * Deterministic and never fails randomly. A real provider would keep the log row and add delivery
  * after commit inside this module; callers do not change.
  */

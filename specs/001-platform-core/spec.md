@@ -12,7 +12,7 @@ hours, and a customer can browse, search and filter kitchens and read menus in K
 Ordering is the next feature and is out of scope, so no cart." (full description in the
 `/speckit-specify` request for 001)
 
-**Sources**: PRD in `docs/prd/`; capability status in `docs/fidelity-matrix.md`.
+**Sources**: PRD in `docs/prd/`; capability status in `docs/poc-scope.md`.
 
 ## Clarifications
 
@@ -503,7 +503,7 @@ flag is for reviewers and is not shown to end users.
 
 ### Integration Fidelity
 
-Per Constitution Principle III and `docs/fidelity-matrix.md`:
+Per Constitution Principle III and `docs/poc-scope.md`:
 
 | Capability | Status in this feature | Notes |
 |---|---|---|

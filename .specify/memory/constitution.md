@@ -5,7 +5,7 @@ town, Uttara Kannada, Karnataka. One Next.js codebase serves four surfaces: a cu
 partner app (restaurants, home kitchens, cloud kitchens), a delivery agent app, and an admin web
 panel. It is being built first as a proof of concept, but these principles are written to hold for
 the real product. The PRD is in `docs/prd/`. The current list of real versus stand-in capabilities
-is in `docs/fidelity-matrix.md`, not here.
+is in `docs/poc-scope.md`, not here.
 
 **How to read this document.** It sets direction and guardrails, not a straitjacket. MUST marks the
 few rules that are genuinely non-negotiable; they change only by amendment. SHOULD marks the
@@ -59,7 +59,7 @@ Naming the content categories up front stops ad-hoc decisions about what gets tr
   interface, so it can be swapped without touching callers.
 - Nothing is silently faked. Stand-in implementations are allowed when a spec declares them; they
   MUST be deterministic, never fail randomly, and be labelled as stand-ins in code and docs.
-- Each spec references `docs/fidelity-matrix.md` and states what it implements fully, what uses a
+- Each spec references `docs/poc-scope.md` and states what it implements fully, what uses a
   stand-in, and what is out of scope.
 
 **Rationale**: A POC that hides its fakes misleads the people evaluating it. Adapters keep the move

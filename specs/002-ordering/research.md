@@ -261,7 +261,7 @@ ordering adds. Versions checked on 2026-10-15.
 | `geocoding` | `Geocoder.search` and `reverse` (R7) | **Real** (Nominatim), plus a STAND-IN for tests. |
 
 Each `index.ts` exports the implementation in use; only geocoding has a selection setting. Every
-stand-in carries a `STAND-IN` header comment and appears in `docs/fidelity-matrix.md`. Full
+stand-in carries a `STAND-IN` header comment and appears in `docs/poc-scope.md`. Full
 signatures are in [contracts/adapters.md](./contracts/adapters.md).
 
 ## R12. Settings

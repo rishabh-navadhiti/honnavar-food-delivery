@@ -3,7 +3,7 @@
 Constitution Principle III, continuing [001 adapters](../../001-platform-core/contracts/adapters.md).
 Each external dependency is reached through one module in `src/shared/adapters/` with a stable
 interface. Stand-ins are deterministic, never fail randomly, carry a `STAND-IN` header comment and
-appear in `docs/fidelity-matrix.md`.
+appear in `docs/poc-scope.md`.
 
 ## Payment: `src/shared/adapters/payment/`
 

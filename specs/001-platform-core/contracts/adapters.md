@@ -3,7 +3,7 @@
 Constitution Principle III: each external dependency is reached through one adapter module with a
 stable interface. Both adapters in this feature are **declared stand-ins**: they are deterministic,
 never fail randomly, carry a `STAND-IN` header comment, and are listed in
-`docs/fidelity-matrix.md`.
+`docs/poc-scope.md`.
 
 ## OTP: `src/shared/adapters/otp/`
 
