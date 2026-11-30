@@ -12,11 +12,11 @@ Next.js codebase serves four surfaces:
 
 The project uses [Spec Kit](https://github.com/github/spec-kit) for spec-driven development:
 
+- **Project state and handover: `docs/PROJECT-STATE.md`** (read first)
 - Project principles: `.specify/memory/constitution.md`
-- Feature specs: `specs/` (001 platform core: `specs/001-platform-core/`; 002 ordering:
-  `specs/002-ordering/`)
+- Feature specs: `specs/` (001 platform core, 002 ordering, 003 visual refresh)
 - Product requirements: `docs/prd/`
-- What is real and what is a stand-in: `docs/fidelity-matrix.md`
+- What is real, a stand-in, or out of scope: `docs/poc-scope.md`
 
 ## Prerequisites
 

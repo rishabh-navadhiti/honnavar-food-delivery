@@ -2,7 +2,7 @@
  * STAND-IN: answers from a fixed list of Honnavar places and never calls the network. Used by
  * integration and end-to-end tests (GEOCODING_PROVIDER=stand-in) and for offline work.
  *
- * Declared in spec 002 and docs/fidelity-matrix.md ("Map search and reverse geocoding").
+ * Declared in spec 002 and docs/poc-scope.md ("Map search and reverse geocoding").
  * Deterministic and never fails.
  */
 import type { Geocoder, Locale } from './types';

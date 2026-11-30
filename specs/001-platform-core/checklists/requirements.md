@@ -32,7 +32,7 @@
 ## Constitution Checks
 
 - [x] Every kind of new text is classified by category (Principle II): see "Text Categories"
-- [x] Real / stand-in / out-of-scope stated against `docs/fidelity-matrix.md` (Principle III): see
+- [x] Real / stand-in / out-of-scope stated against `docs/poc-scope.md` (Principle III): see
   "Integration Fidelity"
 - [x] Mobile surfaces at 360px and the admin panel as desktop-first (Principle IV): SC-003, US4
 - [x] Loading, empty, error and not-found states covered (Principle VII): FR-047, Edge Cases
@@ -43,5 +43,5 @@
 - Iteration 1: FR-004 named an integration point and FR-048 said input is validated "on the
   server"; both reworded to describe behaviour only.
 - Open: one clarification in FR-043 ("Veg only" filter behaviour), awaiting a human answer.
-- `docs/fidelity-matrix.md` row "Phone + OTP login" needs updating to match this spec once it is
+- `docs/poc-scope.md` row "Phone + OTP login" needs updating to match this spec once it is
   approved (noted in the spec's Integration Fidelity section).

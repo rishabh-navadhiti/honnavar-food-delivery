@@ -1,7 +1,7 @@
 /**
  * STAND-IN: no registry lookup; always 'recorded'.
  *
- * Declared in spec 001 (FR-021) and docs/fidelity-matrix.md ("Admin onboarding of partners and
+ * Declared in spec 001 (FR-021) and docs/poc-scope.md ("Admin onboarding of partners and
  * agents"). The admin records a reference; nothing is checked with FSSAI. Format validation lives in
  * the action schema, so it stays when a real adapter replaces this one in ./index.ts.
  */

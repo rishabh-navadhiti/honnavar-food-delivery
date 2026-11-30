@@ -623,7 +623,7 @@ orders, tap Reorder, and land on `/cart` with its available dishes at current pr
   - list the three new adapters and which are stand-ins;
   - note the Nominatim usage policy limits;
   - document `scripts/make-alert-sound.ts`.
-- [X] T116 [P] Check that the 002 rows in `docs/fidelity-matrix.md` match what was delivered (cart, payment stand-in, lifecycle, assignment, messages stand-in, tracker map, new-order alert, geocoding, voice note, delivery estimate), and that every stand-in file (`payment`, `notifications`, `geocoding/stand-in.ts`) has its `STAND-IN` header
+- [X] T116 [P] Check that the 002 rows in `docs/poc-scope.md` match what was delivered (cart, payment stand-in, lifecycle, assignment, messages stand-in, tracker map, new-order alert, geocoding, voice note, delivery estimate), and that every stand-in file (`payment`, `notifications`, `geocoding/stand-in.ts`) has its `STAND-IN` header
 - [X] T117 Run a parity sweep over the new code:
   - `grep` `src/` for hard-coded user-facing text in `aria-label`, `alt`, `placeholder` and `title` (including map marker labels and the recorder);
   - confirm statuses, reasons and message entries change language with the switch;

@@ -11,7 +11,7 @@ same order move through its lifecycle. First demo milestone: customer places, pa
 admin assigns an agent, agent picks up and delivers, customer watches the status and a map."
 (full description in the `/speckit-specify` request for 002)
 
-**Sources**: PRD in `docs/prd/`; capability status in `docs/fidelity-matrix.md`; builds on
+**Sources**: PRD in `docs/prd/`; capability status in `docs/poc-scope.md`; builds on
 `specs/001-platform-core/spec.md` (accounts, kitchens, menus, hours, agents).
 
 ## Clarifications
@@ -622,7 +622,7 @@ Per Constitution Principle II, every new kind of text in this feature belongs to
 
 ### Integration Fidelity
 
-Per Constitution Principle III and `docs/fidelity-matrix.md` (the rows owned by 002 stay as listed
+Per Constitution Principle III and `docs/poc-scope.md` (the rows owned by 002 stay as listed
 there; this feature adds rows for map search and address lookup, the landmark voice note and the
 expected delivery time):
 

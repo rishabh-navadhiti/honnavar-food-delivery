@@ -11,7 +11,7 @@ agent, admin). No new business behaviour: every existing unit, integration and e
 green, message keys may be added but not renamed, and the four-tap path from home to a placed cash
 order is kept." (full description in the `/speckit-specify` request for 003)
 
-**Sources**: PRD in `docs/prd/`; capability status in `docs/fidelity-matrix.md`; builds on
+**Sources**: PRD in `docs/prd/`; capability status in `docs/poc-scope.md`; builds on
 `specs/001-platform-core/spec.md` and `specs/002-ordering/spec.md`, whose behaviour this feature
 keeps unchanged. Layout problems come from the owner's first walkthrough of 002.
 
@@ -409,7 +409,7 @@ already categorised in 001 and 002 keeps its category.
 
 ### Integration Fidelity
 
-Per Constitution Principle III and `docs/fidelity-matrix.md`: this feature changes no integration.
+Per Constitution Principle III and `docs/poc-scope.md`: this feature changes no integration.
 Every row stays as 001 and 002 left it (UPI and SMS/WhatsApp remain declared stand-ins and keep
 their visible demo labels in the new design). Map tiles and address lookup are unchanged.
 

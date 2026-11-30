@@ -94,7 +94,7 @@ was rejected. Versions are the current stable releases checked on 2026-10-14.
   feature, each with a TypeScript interface and a selected implementation:
   - `otp`: `OtpProvider` with `requestCode(phone)` and `verifyCode(phone, code)`. The only
     implementation is `StandInOtpProvider` (fixed code, never sends, deterministic), labelled
-    `STAND-IN` in its file header and in `docs/fidelity-matrix.md`.
+    `STAND-IN` in its file header and in `docs/poc-scope.md`.
   - `verification`: `VerificationProvider` with `check({ kind, reference })`. The only
     implementation is `StandInVerificationProvider`: it records and always returns `recorded`,
     with no registry lookup, and is labelled `STAND-IN`.

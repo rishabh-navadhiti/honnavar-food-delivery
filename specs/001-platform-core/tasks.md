@@ -733,7 +733,7 @@ listing that role's accounts and the fixed code.
   - every npm script;
   - how to replace `seed/catalogue.json` and `seed/images/` with the researched catalogue;
   - the "one sanctioned tool per concern" table: framework Next.js; language TypeScript 6; styling Tailwind CSS 4; database PostgreSQL 17; ORM and migrations Drizzle; validation Zod; i18n next-intl; images sharp; unit and integration tests Vitest; end-to-end tests Playwright; lint ESLint; format Prettier; script runner tsx.
-- [X] T123 [P] Check that the `001` rows in `docs/fidelity-matrix.md` still match the delivered stand-ins (OTP fixed code and demo panel; verification recorded without lookup), and that every stand-in file has its `STAND-IN` header
+- [X] T123 [P] Check that the `001` rows in `docs/poc-scope.md` still match the delivered stand-ins (OTP fixed code and demo panel; verification recorded without lookup), and that every stand-in file has its `STAND-IN` header
 - [X] T124 Run a parity sweep:
   - `grep` `src/` for hard-coded user-facing text that lint may miss (string literals passed to `aria-label`, `alt`, `placeholder`, `title`);
   - make sure every meaningful image has alt text from a key or the localised name;
