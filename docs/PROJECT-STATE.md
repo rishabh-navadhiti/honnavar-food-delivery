@@ -14,8 +14,8 @@ such boundary is an adapter with a labelled stand-in (see "What is real and what
 
 - Live demo: https://honnavar-food-delivery.vercel.app (Vercel, Singapore) on Neon Postgres.
 - Product requirements: the short PRD in `docs/prd/` (what the POC was built from) and the full
-  requirements document from NavaDhiti (ask the project owner for the Google Doc link); the
-  differences between them and the POC are summarised in "What a live app needs".
+  requirements document from NavaDhiti; the differences between them and the POC are summarised
+  in "What a live app needs".
 - Process artefacts: `.specify/memory/constitution.md` (principles), `specs/00N-*/` (spec, plan,
   research, data model, contracts, tasks per feature).
 
