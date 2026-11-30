@@ -5,9 +5,8 @@ Last updated 2026-11-30. This is the document to read first when taking over the
 ## What this is
 
 A proof of concept for a bilingual (Kannada / English) hyperlocal food-delivery platform for
-Honnavar, Uttara Kannada. One Next.js codebase serves four surfaces: customer, food partner,
-delivery agent and admin. It was built in four weeks with GitHub Spec Kit as a spec-driven process
-and AI-assisted implementation, as a client demo and as a showcase of that process.
+Honnavar, Uttara Kannada. One Next.js codebase with four portals, each with its own login:
+customer, food partner, delivery agent and admin.
 
 It is a demo. Nothing in it moves money, sends a message, or talks to a government registry. Every
 such boundary is an adapter with a labelled stand-in (see "What is real and what is not").
