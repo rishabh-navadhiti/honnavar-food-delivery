@@ -13,6 +13,7 @@ Next.js codebase serves four surfaces:
 The project uses [Spec Kit](https://github.com/github/spec-kit) for spec-driven development:
 
 - **Project state and handover: `docs/PROJECT-STATE.md`** (read first)
+- Demo guide, logins and a full order run-through: `docs/DEMO-GUIDE.md`
 - Project principles: `.specify/memory/constitution.md`
 - Feature specs: `specs/` (001 platform core, 002 ordering, 003 visual refresh)
 - Product requirements: `docs/prd/`
